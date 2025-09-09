@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Story of Lord Ram</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to right, #2e3192, #1bffff);
+      color: #fdfdfd;
+      line-height: 1.8;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.6);
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+      color: #ffcc00;
+      text-shadow: 2px 2px 6px black;
+    }
+    main {
+      max-width: 950px;
+      margin: auto;
+      padding: 30px;
+    }
+    section {
+      background: rgba(0, 0, 0, 0.55);
+      border-radius: 14px;
+      box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+      margin-bottom: 40px;
+      padding: 25px;
+    }
+    section h2 {
+      text-align: center;
+      font-size: 1.8rem;
+      color: #ffcc00;
+      margin-bottom: 15px;
+      text-shadow: 1px 1px 4px black;
+    }
+    section img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      margin: 20px auto;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.6);
+    }
+    p {
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+      text-align: justify;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.7);
+      font-size: 1rem;
+      margin-top: 30px;
+    }
+    footer span {
+      color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Story of Lord Ram</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Birth of Lord Ram</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Birth_of_Rama.jpg" alt="Birth of Lord Ram">
+      <p>The story of Lord Ram, told in the great epic Ramayana, begins in the prosperous kingdom of Ayodhya, ruled by King Dasharatha of the Solar dynasty. Though the king had immense wealth, power, and wisdom, he had no children. To fulfill his wish, he performed the Putrakameshti Yajna, a sacred sacrifice. As a result, Lord Vishnu, the preserver of the universe, incarnated on earth. Rama was born to Queen Kaushalya, Bharata to Queen Kaikeyi, and Lakshmana and Shatrughna to Queen Sumitra.</p>
+    </section>
+
+    <section>
+      <h2>Marriage with Sita</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Sita_Swayamvar.jpg" alt="Rama and Sita marriage">
+      <p>As a young prince, Rama traveled with Sage Vishwamitra to Mithila, where King Janaka was holding a swayamvara for his daughter Sita. The challenge was to string the mighty bow of Lord Shiva. While many failed, Rama effortlessly lifted the bow and broke it in two. Thus, Sita chose Rama as her husband, and their marriage was celebrated with great joy.</p>
+    </section>
+
+    <section>
+      <h2>Exile to the Forest</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Rama_Sita_and_Lakshmana_exile.jpg" alt="Rama, Sita and Lakshmana in exile">
+      <p>King Dasharatha, bound by a promise, was forced to exile Rama for fourteen years. Rama, Sita, and Lakshmana departed for the forest, leaving Ayodhya in grief. King Dasharatha soon died of sorrow. The trio wandered through forests, meeting sages and facing many challenges.</p>
+    </section>
+
+    <section>
+      <h2>Abduction of Sita</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/Ravana_abducting_Sita.jpg" alt="Ravana abducting Sita">
+      <p>Shurpanakha’s insult led Ravana to plot the abduction of Sita. Disguised as a sage, he kidnapped her and carried her away to Lanka. Rama and Lakshmana, upon discovering her disappearance, vowed to rescue her.</p>
+    </section>
+
+    <section>
+      <h2>The Great War</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Rama_and_Ravana_in_battle.jpg" alt="Rama and Ravana battle">
+      <p>With the help of Sugriva and Hanuman, Rama gathered the Vanara army. Hanuman leapt across the ocean to Lanka, giving Sita Rama’s ring. The Vanaras built the bridge, Rama Setu, and war broke out. After fierce battles, Rama defeated Ravana with the Brahmastra.</p>
+    </section>
+
+    <section>
+      <h2>Victory & Return</h2>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Rama_Return_Ayodhya.jpg" alt="Rama returns to Ayodhya">
+      <p>Sita proved her chastity through Agni Pariksha. With Ravana defeated and Vibhishana crowned king of Lanka, Rama, Sita, and Lakshmana returned to Ayodhya. Their return was celebrated with lamps, marking the festival of Diwali. Rama was crowned king, and his reign became the golden age of righteousness and prosperity.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>By <span>Aarish</span></p>
+  </footer>
+
+</body>
+</html>
+
